@@ -4,7 +4,7 @@
 
 - 你的仓库地址：https://github.com/Aelume/dev-2026-05
 - 开发分支名：dev-xiugai
-- Pull Request 链接：
+- Pull Request 链接：https://github.com/Aelume/dev-2026-05/pull/1
 
 ## 我做了什么
 
