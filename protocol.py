@@ -11,14 +11,20 @@ def handle_message(message: str) -> str:
 
     if command == "ECHO":
         # TODO: return the text after ECHO
-        return ""
+        return " ".join(parts[1:])
 
     if command == "UPPER":
         # TODO: convert the remaining text to uppercase
-        return ""
+        return " ".join(parts[1:]).upper()
 
     if command == "ADD":
         # TODO: add two integers like: ADD 1 2
-        return "0"
+        if len(parts) != 3:
+            return "ERROR invalid arguments"
+        try:
+            result = int(parts[1]) + int(parts[2])
+            return str(result)
+        except ValueError:
+            return "ERROR invalid arguments"
 
     return "ERROR unknown command"
